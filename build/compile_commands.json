@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/hong/code/learn_cpp/build",
+  "command": "/usr/local/bin/g++  -I/home/hong/code/learn_cpp/include -g -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/coroutine_lib.dir/src/coroutine_example.cpp.o -c /home/hong/code/learn_cpp/src/coroutine_example.cpp",
+  "file": "/home/hong/code/learn_cpp/src/coroutine_example.cpp",
+  "output": "CMakeFiles/coroutine_lib.dir/src/coroutine_example.cpp.o"
+},
+{
+  "directory": "/home/hong/code/learn_cpp/build",
+  "command": "/usr/local/bin/g++  -I/home/hong/code/learn_cpp/include -g -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/coroutine_demo.dir/src/main.cpp.o -c /home/hong/code/learn_cpp/src/main.cpp",
+  "file": "/home/hong/code/learn_cpp/src/main.cpp",
+  "output": "CMakeFiles/coroutine_demo.dir/src/main.cpp.o"
+}
+]

@@ -1,0 +1,2 @@
+/usr/bin/ar qc libcoroutine_lib.a CMakeFiles/coroutine_lib.dir/src/coroutine_example.cpp.o
+/usr/bin/ranlib libcoroutine_lib.a
